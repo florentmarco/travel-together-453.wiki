@@ -1,4 +1,4 @@
-Welcome to the travel-together-453 wiki!
+**Welcome to the travel-together-453 wiki!**
 
 [Heroku link](https://travel-together-453.herokuapp.com/)
 
