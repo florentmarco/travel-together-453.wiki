@@ -7,3 +7,5 @@
 [Whimsical link](https://whimsical.com/traveltogether-7LQrqtMwEogJeUWf7gg8oX)
 
 [DB Schema](https://kitt.lewagon.com/db/18029)
+
+[UIKIT on local](http://localhost:3000/uikit)
