@@ -8,4 +8,4 @@
 
 [DB Schema](https://kitt.lewagon.com/db/18029)
 
-[UIKIT on local](http://localhost:3000/uikit)
+[UI kit on local](http://localhost:3000/uikit)
