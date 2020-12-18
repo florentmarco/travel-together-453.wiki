@@ -9,3 +9,5 @@
 [DB Schema](https://kitt.lewagon.com/db/18029)
 
 [UI kit on local](http://localhost:3000/uikit)
+
+https://docs.google.com/spreadsheets/d/1Z15PS1rFy5Ae50o0gjp-8yqplCbLKw8cFIKryhEJdWg/edit#gid=0
